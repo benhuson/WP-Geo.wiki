@@ -1,5 +1,8 @@
 Download the current release from the [WordPress Repository](http://wordpress.org/extend/plugins/wp-geo/).
 
+Please post any bugs as [issues](https://github.com/benhuson/WP-Geo/issues).
+I welcome code contributions, preferably via GitHub [pull request](https://help.github.com/articles/using-pull-requests).
+
 * Install & Configure
 * Template Tags
 * Shortcodes
