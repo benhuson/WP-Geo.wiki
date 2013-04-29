@@ -1,1 +1,1 @@
-Welcome to the WP-Geo wiki!
+Download the current release from the [WordPress Repository](http://wordpress.org/extend/plugins/wp-geo/).
