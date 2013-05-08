@@ -3,7 +3,7 @@
 ### API Filters
 
 **wpgeo_google_api_key**  
-_Not yet documented._
+_Change the Google API Key._
 
 **wpgeo_api_string**  
 _Not yet documented._
@@ -17,7 +17,7 @@ _Not yet documented._
 _Enable/disabled WP Geo maps for a page._
 
 **wp_geo_locale**  
-_Not yet documented._
+_Set the preferred Google Maps locale._
 
 **wpgeo_map_js_preoverlays**  
 _Not yet documented._
@@ -29,21 +29,21 @@ _Not yet documented._
 _Not yet documented._
 
 **wpgeo_map_link**  
-_Not yet documented._
+_Filters links to Google Maps._
 
 ### Marker Filters
 
 **wpgeo_markers**  
-_Not yet documented._
+_Use to add extra marker icons to the marker array._
 
 **wpgeo_marker_icon**  
-_Not yet documented._
+_Used to change a marker icon used for a marker._
 
 **wpgeo_api_{api_string}_markericon**  
 _Not yet documented._
 
 **wpgeo_point_title**  
-_Not yet documented._
+_Change the marker text label._
 
 ### Admin Filters
 
