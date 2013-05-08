@@ -6,5 +6,5 @@ I welcome code contributions, preferably via GitHub [pull request](https://help.
 * Install & Configure
 * Template Tags
 * Shortcodes
-* Hooks & Filters
+* [Hooks & Filters]
 * Custom APIs (coming in a future version)
