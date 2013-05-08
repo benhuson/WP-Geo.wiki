@@ -1,1 +1,0 @@
-wpgeo_show_maps
