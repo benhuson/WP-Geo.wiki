@@ -11,7 +11,7 @@
 ```php
 <?php
 $query = array(
-    'width'    => $wp_geo_options['default_map_width'],
+	'width'    => $wp_geo_options['default_map_width'],
     'height'   => $wp_geo_options['default_map_height'],
 		'type'            => $wp_geo_options['google_map_type'],
 		'polylines'       => $wp_geo_options['show_polylines'],
