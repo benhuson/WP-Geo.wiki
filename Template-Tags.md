@@ -31,7 +31,7 @@ _Not yet documented._
 **get_wpgeo_map( $query, $options = null )**  
 _Not yet documented._
 
-**[wpgeo_map( $query, $options = null )](https://github.com/benhuson/WP-Geo/wiki/wpgeo_map())**  
+**[wpgeo_map( $query, $options = null )](https://github.com/benhuson/WP-Geo/wiki/wpgeo_map)**  
 _Not yet documented._
 
 **wpgeo_post_static_map( $post_id = 0, $query = null )**  
