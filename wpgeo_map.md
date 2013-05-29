@@ -65,6 +65,7 @@ wpgeo_map( array(
 	'cat' => 4
 ) );
 ?>
+```
 
 ### Current Category Map
 
