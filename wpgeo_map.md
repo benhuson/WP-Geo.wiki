@@ -2,11 +2,13 @@
 
 ## Usage
 
+```php
 <?php wpgeo_map( $query ); ?>
+```
 
 ### Default Usage
 
-```
+```php
 <?php
 $query = array(
 'width'           => $wp_geo_options['default_map_width'],
@@ -32,7 +34,8 @@ $query = array(
         'post_mime_type'  => null,
         'post_parent'     => null
 );
-?>```
+?>
+```
 
 ## Parameters
 
