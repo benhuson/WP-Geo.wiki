@@ -57,6 +57,27 @@ Output is echoed.
 
 ### Category Map
 
+Output all posts from a category with ID 4.
+
+```php
+<?php
+wpgeo_map( array(
+	'cat' => 4
+) );
+?>
+
+### Current Category Map
+
+Output all posts from the current category.
+
+```php
+<?php
+wpgeo_map( array(
+	'cat' => get_query_var( 'cat' )
+) );
+?>
+```
+
 ## Source File
 
 wpgeo_map() is located in [includes/templates.php](https://github.com/benhuson/WP-Geo/blob/master/includes/templates.php)
