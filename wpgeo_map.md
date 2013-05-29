@@ -39,12 +39,12 @@ $query = array(
 
 ## Parameters
 
-**$query** 
-(array) List of query parameters. For a full list see [get_posts()](http://codex.wordpress.org/Template_Tags/get_posts).
+**$query**  
+_(array)_ List of query parameters. For a full list see [get_posts()](http://codex.wordpress.org/Template_Tags/get_posts).
 _Default: Same as get_posts()_
 
-**$options** 
-(array) (Optional) List of options. CUrrently not used.
+**$options**  
+_(array) (Optional)_ List of options. Currently not used.
 
 ## Return Value
 
