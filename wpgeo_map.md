@@ -8,8 +8,11 @@
 
 ### Default Usage
 
+For a full list of query parameters see [get_posts()](http://codex.wordpress.org/Template_Tags/get_posts).  
+
 ```php
 <?php
+$wp_geo_options = get_option( 'wp_geo_options' );
 $query = array(
 	'width'           => $wp_geo_options['default_map_width'],
 	'height'          => $wp_geo_options['default_map_height'],
