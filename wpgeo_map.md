@@ -11,8 +11,8 @@
 ```php
 <?php
 $query = array(
-'width'           => $wp_geo_options['default_map_width'],
-		'height'          => $wp_geo_options['default_map_height'],
+    'width'    => $wp_geo_options['default_map_width'],
+    'height'   => $wp_geo_options['default_map_height'],
 		'type'            => $wp_geo_options['google_map_type'],
 		'polylines'       => $wp_geo_options['show_polylines'],
 		'polyline_colour' => $wp_geo_options['polyline_colour'],
@@ -40,7 +40,7 @@ $query = array(
 ## Parameters
 
 **$query**  
-_(array)_ List of query parameters. For a full list see [get_posts()](http://codex.wordpress.org/Template_Tags/get_posts).
+_(array)_ List of query parameters. For a full list see [get_posts()](http://codex.wordpress.org/Template_Tags/get_posts).  
 _Default: Same as get_posts()_
 
 **$options**  
