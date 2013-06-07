@@ -19,8 +19,8 @@ _Enable/disabled WP Geo maps for a page._
 **wp_geo_locale**  
 _Set the preferred Google Maps locale._
 
-**wpgeo_map_js_preoverlays**  
-_Not yet documented._
+**[wpgeo_map_js_preoverlays](https://github.com/benhuson/WP-Geo/wiki/wpgeo_map_js_preoverlays)**  
+Used to output JavaScript after the map is defined.
 
 **wpgeo_the_content_map**  
 _Not yet documented._
