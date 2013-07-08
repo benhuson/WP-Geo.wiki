@@ -34,6 +34,12 @@ _Filters links to Google Maps._
 **wpgeo_map_default_query_args**  
 _Filters links to Google Maps._
 
+**wpgeo_static_map_url**  
+_Filters links to Google Maps._
+
+**wpgeo_map_url**  
+_Filters links to Google Maps._
+
 ### Marker Filters
 
 **wpgeo_markers**  
