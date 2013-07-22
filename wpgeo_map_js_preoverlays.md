@@ -7,7 +7,7 @@ The second parameters is the map variable which defines the map in JavaScript.
 
 ### Example
 
-The following add styling to a map.  
+The following adds styling to a map.  
 For further information about styling see the [Google Style Maps documentation](https://developers.google.com/maps/documentation/javascript/styling) or to easily create a styles array try this [Styled Maps Wizard](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html).
 
 ```php
