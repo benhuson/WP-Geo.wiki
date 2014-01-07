@@ -11,6 +11,9 @@ _Not yet documented._
 **wpgeo_decode_api_string**  
 _Not yet documented._
 
+**wpgeo_marker_link**
+_Not yet documented._
+
 ### Map Filters
 
 **wpgeo_show_maps**  
