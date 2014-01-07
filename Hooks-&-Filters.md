@@ -12,7 +12,7 @@ _Not yet documented._
 _Not yet documented._
 
 **wpgeo_marker_link**  
-_Not yet documented._
+_Customise or remove a marker link._
 
 ### Map Filters
 
