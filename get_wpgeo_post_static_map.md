@@ -19,6 +19,10 @@ echo get_wpgeo_post_static_map( get_the_ID(), array(
 ?>
 ```
 
+### Important Note:
+
+The width and height must be integers. A map cannot be create if either of the dimensions are a percentage. If your default map width setting is a percentage you should override this with an exact width a shown above. 
+
 ## Parameters
 
 **$post_id**  
