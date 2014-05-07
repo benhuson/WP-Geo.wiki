@@ -35,7 +35,7 @@ _Not yet documented._
 _Not yet documented._
 
 **wpgeo_post_static_map( $post_id = 0, $query = null )**  
-_Not yet documented._
+Displays a static map image.
 
-**get_wpgeo_post_static_map( $post_id = 0, $query = null )**  
-_Not yet documented._
+**[get_wpgeo_post_static_map( $post_id = 0, $query = null )](https://github.com/benhuson/WP-Geo/wiki/get_wpgeo_post_static_map)**  
+Gets HTML to display a static map image.
