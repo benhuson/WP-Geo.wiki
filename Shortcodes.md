@@ -17,7 +17,7 @@ _Not yet documented._
 Show a post map in your post content.
 
 **wp_geo_map**  
-_Deprecated. Use [wpgeo_map] instead._
+_Deprecated. Use `[wpgeo_map]` instead._
 
 **[wpgeo_mashup](https://github.com/benhuson/WP-Geo/wiki/%5Bwpgeo_mashup%5D)**  
 Displays a map with multiple post markers.
