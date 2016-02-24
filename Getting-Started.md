@@ -18,4 +18,4 @@ Once you have set a location for your page and published it, if you set ‘Show 
 
 ## Adding a WP Geo widget
 
-To add a widget, go to the Appearance > Widgets page in your WordPress admin. For more information on how to configure your widget, please read the WP Geo Widget page.
+To add a widget, go to the Appearance > Widgets page in your WordPress admin. For more information on how to configure your widget, please read the [WP Geo Widget](https://github.com/benhuson/WP-Geo/wiki/Widgets) page.
