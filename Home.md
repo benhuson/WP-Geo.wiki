@@ -10,4 +10,4 @@ I welcome code contributions, preferably via GitHub [pull request](https://help.
 * [CSS & Styling](https://github.com/benhuson/WP-Geo/wiki/CSS-&-Styling)
 * [Hooks & Filters](https://github.com/benhuson/WP-Geo/wiki/Hooks-&-Filters)
 * [Theme Compatibility](https://github.com/benhuson/WP-Geo/wiki/Theme-Compatibility)
-* Custom APIs (coming in a future version)
+* [FAQs](https://github.com/benhuson/WP-Geo/wiki/FAQs)
