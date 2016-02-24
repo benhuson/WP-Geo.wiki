@@ -1,4 +1,4 @@
-Displays a map with multiple post markers.
+This shortcode displays a map with multiple post markers.
 
 You can add extra parameters to this shortcode. For example:  
 `[wpgeo_mashup height="500px" width="100%"]`
