@@ -6,5 +6,6 @@ I welcome code contributions, preferably via GitHub [pull request](https://help.
 * [Install / Upgrade](https://github.com/benhuson/WP-Geo/wiki/Install-&-Upgrade)
 * [Template Tags](https://github.com/benhuson/WP-Geo/wiki/Template-Tags)
 * [Shortcodes](https://github.com/benhuson/WP-Geo/wiki/Shortcodes)
+* [Widgets] (https://github.com/benhuson/WP-Geo/wiki/Widgets)
 * [Hooks & Filters](https://github.com/benhuson/WP-Geo/wiki/Hooks-&-Filters)
 * Custom APIs (coming in a future version)
