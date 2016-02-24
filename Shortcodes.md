@@ -1,8 +1,8 @@
-**[wpgeo_latitude]**  
-_Not yet documented._
+**wpgeo_latitude**  
+Display the latitude value in your post.
 
-**[wpgeo_longitude]**  
-_Not yet documented._
+**wpgeo_longitude**  
+Display the longitude value in your post.
 
 **[wpgeo_title]**  
 _Not yet documented._
